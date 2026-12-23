@@ -1,0 +1,28 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "cpu": "Intel64 Family 6 Model 158 Stepping 13, GenuineIntel",
+  "python": "3.12.2",
+  "packages": {
+    "pulp": "3.3.0",
+    "highspy": "1.12.0",
+    "numpy": "2.2.6",
+    "networkx": "3.5",
+    "pandas": "2.3.3",
+    "streamlit": "1.51.0",
+    "pytest": "8.4.2"
+  },
+  "sha256": {
+    "dispatch\\__init__.py": "8ae1a9f849e6f6677660822b3c9f6314ea4f2366405aa8cc05c0cfd14fa6a4f6",
+    "dispatch\\business.py": "c1631d0eef3d659c43e77c0969cfae3c1955e06a440afb1ff170f014722f7a9c",
+    "dispatch\\charts.py": "d060f4e3294475654ab35aa3d2d5dcc113ca6a5a2fbc3a34483873e6f9e23ab8",
+    "dispatch\\experiments.py": "6be03a8f5331a5bb4621b01adc89d0bc6a0afa72ffd99076adab30bff5b375da",
+    "dispatch\\loading.py": "baf78c841f3b84dc59401f8195177c7bbae5384013bc75897c3fe120771ad3ce",
+    "dispatch\\optimization.py": "ccc656c39b85ccff7c13211d21e10e1cc62f4afe212c3871bde5c899342de17e",
+    "dispatch\\routing.py": "e1d54491d17ce813ddc1e6ce23c771327548433e20231a9afe0a68fee6ed3b69",
+    "dispatch\\scenario.py": "6443970db666a7b8a42ea8acf88933da1bc5408341f68f3d3f795211373a5045",
+    "app.py": "bd31bcca55ff391b4039aa3043f1d4b2ccda909bf082798cb738f8feade3126f",
+    "outputs\\experiments.csv": "4353476e40d0c50fec28d6858ab6bc4dcc67b50ab9215866c2b45f555df2d4cd",
+    "outputs\\searches.csv": "fc80da1d06bfab3e69bfcfaabb0f290591a95c3aad46024a876a0f5f7b0d53f9",
+    "defense\\measure.py": "c31ce700eed62ae5dac0dc2d8f99cb1369d61bfd5d1e90a3a119923c68ef5258"
+  }
+}

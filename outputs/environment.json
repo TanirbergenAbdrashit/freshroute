@@ -1,0 +1,27 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.12.2",
+  "packages": {
+    "pulp": "3.3.0",
+    "highspy": "1.12.0",
+    "networkx": "3.5",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6"
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "settings": {
+    "policy": "Profit-first",
+    "service": 0.0,
+    "floor": 0.0,
+    "budget": null,
+    "weight": "km",
+    "algorithm": "Dijkstra",
+    "load_h": 0.1,
+    "unload_h": 0.1,
+    "seconds": 10.0
+  }
+}
